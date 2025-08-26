@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/strings.xml -->
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Weather App</string>
+
+    <!-- Content Descriptions for Accessibility -->
+    <string name="background_image_description">Background image of the current weather</string>
+    <string name="search_icon_description">Search for a location</string>
+    <string name="weather_condition_icon">Icon representing the current weather condition</string>
+
+    <!-- UI Text -->
+    <string name="your_location">Your location</string>
+    <string name="city_delhi">Delhi</string>
+    <string name="country_india">India</string>
+    <string name="last_updated_10m_ago">Last updated 10m ago</string>
+    <string name="date_thu_06">Thu, 06</string>
+    <string name="weather_sunny">Sunny</string>
+    <string name="temperature_19">19°</string>
+    <string name="reload">Reload</string>
+</resources>
