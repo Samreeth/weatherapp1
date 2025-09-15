@@ -28,7 +28,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintGuide_begin="329dp" />
+        app:layout_constraintGuide_begin="345dp" />
 
     <!-- "Your location" button/label -->
     <TextView
@@ -99,9 +99,10 @@
         android:elevation="8dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/guideline"
-        app:layout_constraintVertical_bias="0.0">
+        app:layout_constraintVertical_bias="1.0">
 
         <!-- Last Updated Text -->
         <TextView
@@ -110,9 +111,9 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="24dp"
             android:layout_marginTop="24dp"
+            android:fontFamily="@font/raleway_bold"
             android:text="@string/last_updated_10m_ago"
             android:textColor="@android:color/darker_gray"
-            android:fontFamily="@font/raleway_bold"
             android:textSize="14sp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -124,12 +125,12 @@
             android:layout_height="wrap_content"
             android:layout_marginEnd="24dp"
             android:background="@drawable/rounded_grey_background"
+            android:fontFamily="@font/raleway_bold"
             android:gravity="center"
             android:padding="12dp"
             android:text="@string/date_thu_06"
             android:textColor="@android:color/black"
             android:textStyle="bold"
-            android:fontFamily="@font/raleway_bold"
             app:layout_constraintBottom_toBottomOf="@+id/lastUpdatedTextView"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="@+id/lastUpdatedTextView" />
@@ -140,43 +141,45 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
+            android:fontFamily="@font/raleway_bold"
             android:text="@string/weather_sunny"
             android:textColor="@android:color/black"
             android:textSize="34sp"
             android:textStyle="bold"
-            android:fontFamily="@font/raleway_bold"
             app:layout_constraintStart_toStartOf="@+id/lastUpdatedTextView"
             app:layout_constraintTop_toBottomOf="@+id/lastUpdatedTextView" />
 
         <!-- Temperature Text -->
+
+        <!-- Weather Icon -->
+        <!-- Replace 'ic_sunny' with your weather condition icon. -->
         <TextView
             android:id="@+id/temperatureTextView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:fontFamily="@font/raleway_bold"
             android:text="@string/temperature_19"
             android:textColor="@android:color/black"
             android:textSize="120sp"
             android:textStyle="bold"
-            android:fontFamily="@font/raleway_bold"
             app:layout_constraintBottom_toTopOf="@+id/reloadButton"
             app:layout_constraintEnd_toStartOf="@+id/weatherIcon"
             app:layout_constraintHorizontal_chainStyle="packed"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/weatherConditionTextView" />
+            app:layout_constraintTop_toBottomOf="@+id/weatherConditionTextView"
+            app:layout_constraintVertical_bias="0.23" />
 
-        <!-- Weather Icon -->
-        <!-- Replace 'ic_sunny' with your weather condition icon. -->
         <ImageView
             android:id="@+id/weatherIcon"
             android:layout_width="80dp"
             android:layout_height="80dp"
             android:layout_marginStart="8dp"
+            android:contentDescription="@string/weather_condition_icon"
             android:src="@drawable/ic_sunny"
             app:layout_constraintBottom_toBottomOf="@+id/temperatureTextView"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toEndOf="@+id/temperatureTextView"
             app:layout_constraintTop_toTopOf="@+id/temperatureTextView"
-            android:contentDescription="@string/weather_condition_icon"
             app:tint="@android:color/darker_gray" />
 
         <!-- Reload Button -->
@@ -186,11 +189,11 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="32dp"
             android:background="@drawable/rounded_grey_background"
+            android:fontFamily="@font/raleway_bold"
             android:paddingStart="40dp"
             android:paddingEnd="40dp"
             android:text="@string/reload"
             android:textAllCaps="false"
-            android:fontFamily="@font/raleway_bold"
             android:textColor="@android:color/white"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
